@@ -1,0 +1,17 @@
+{
+  "id": "./",
+  "name": "Palestra de Torgue",
+  "short_name": "Torgue",
+  "description": "Campañas para la Palestra sangrienta del Sr. Torgue",
+  "lang": "es",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#241e19",
+  "theme_color": "#111111",
+  "icons": [
+    { "src": "icono-192.png", "sizes": "192x192", "type": "image/png" },
+    { "src": "icono-512.png", "sizes": "512x512", "type": "image/png" },
+    { "src": "icono-recortable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
